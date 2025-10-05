@@ -1,0 +1,32 @@
+[
+  {
+    "name": "New Delhi",
+    "country": "IN",
+    "lat": 28.6139,
+    "lon": 77.209
+  },
+  {
+    "name": "Mumbai",
+    "country": "IN",
+    "lat": 19.076,
+    "lon": 72.8777
+  },
+  {
+    "name": "Los Angeles",
+    "country": "US",
+    "lat": 34.0522,
+    "lon": -118.2437
+  },
+  {
+    "name": "Tokyo",
+    "country": "JP",
+    "lat": 35.6895,
+    "lon": 139.6917
+  },
+  {
+    "name": "London",
+    "country": "GB",
+    "lat": 51.5074,
+    "lon": -0.1278
+  }
+]
